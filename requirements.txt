@@ -1,0 +1,8 @@
+streamlit
+ultralytics
+opencv-python
+bcrypt
+paddlepaddle
+paddleocr
+pandas
+pillow
